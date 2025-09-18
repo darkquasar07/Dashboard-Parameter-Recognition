@@ -1,4 +1,4 @@
-# Dashboard Detection & OCR — README (Short)
+# Dashboard Parameter Recognition
 
 ## Overview
 
