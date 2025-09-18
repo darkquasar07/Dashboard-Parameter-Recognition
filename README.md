@@ -8,11 +8,12 @@ A compact pipeline to extract analog (speed, RPM) and digital (range, temperatur
 
 ## Features
 
-* Icon detection via template matching (check engine, ABS, airbag, etc.)
-* Analog needle detection using masked Canny + HoughLines and angle→value mapping
-* Digital readout OCR with preprocessing (equalization, adaptive thresholding)
-* ROI derivation from template anchors for adaptable layouts
-* Tunable parameters for calibration and speed/performance trade-offs
+* Detects warning icons (e.g., check engine, ABS, airbag) using template matching.
+* Reads analog gauges (speedometer, tachometer) by detecting the needle with edge detection and Hough line transform.
+* Extracts digital information like range, temperature, and gear using OCR (EasyOCR / pytesseract).
+* Locates digital display areas with template matching for anchors like `km` or `°C`.
+* Provides a combined summary with speed, RPM, digital readings, and detected symbols.
 
 ---
+
 
